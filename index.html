@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional markdown editor and previewer with real-time preview, GitHub-flavored markdown support, dark/light themes, and export capabilities. Perfect for documentation, blogging, and note-taking." />
+    <meta name="keywords" content="markdown editor, markdown previewer, markdown to html, github markdown, real-time preview, documentation tool, note taking, blog writing" />
+    <meta name="author" content="Markdown Previewer Pro" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Markdown Previewer Pro - Professional Markdown Editor" />
+    <meta property="og:description" content="Create, edit, and preview markdown documents with professional features including real-time collaboration, export options, and beautiful themes." />
+    <meta property="og:image" content="/src/assets/images/og-image.png" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Markdown Previewer Pro - Professional Markdown Editor" />
+    <meta property="twitter:description" content="Create, edit, and preview markdown documents with professional features including real-time collaboration, export options, and beautiful themes." />
+    <meta property="twitter:image" content="/src/assets/images/og-image.png" />
+    
+    <!-- PWA -->
+    <meta name="theme-color" content="#4F46E5" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/src/assets/images/icon-192x192.png" />
+    
+    <title>Markdown Previewer Pro - Professional Markdown Editor & Real-time Preview</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="/src/main.css" rel="stylesheet" />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Markdown Previewer Pro",
+      "description": "Professional markdown editor and previewer with real-time preview capabilities",
+      "url": "https://markdown-previewer-pro.com",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Real-time markdown preview",
+        "GitHub-flavored markdown support",
+        "Dark and light themes",
+        "Export to multiple formats",
+        "Table of contents generation",
+        "Syntax highlighting",
+        "Mobile responsive design"
+      ]
+    }
+    </script>
+    
+    <script>
+      // Register service worker for PWA functionality
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
