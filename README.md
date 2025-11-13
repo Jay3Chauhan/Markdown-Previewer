@@ -44,11 +44,17 @@ A professional, feature-rich markdown editor and previewer with real-time previe
 
 ```bash
 # Clone the repository
-git clone https://github.com/username/markdown-previewer-pro.git
-cd markdown-previewer-pro
+git clone https://github.com/Jay3Chauhan/Markdown-Previewer.git
+cd Markdown-Previewer
 
 # Install dependencies
 npm install
+
+# Copy environment configuration
+cp .env.example .env
+
+# (Optional) Edit .env to customize port and other settings
+# Default port is 5173
 
 # Start development server
 npm run dev
@@ -60,7 +66,30 @@ npm run build
 npm run preview
 ```
 
-The application will be available at `http://localhost:3000`
+The application will be available at `http://localhost:5173` (or your configured port)
+
+### Environment Configuration
+
+This project uses environment variables for configuration. See [ENV_CONFIG.md](ENV_CONFIG.md) for detailed documentation.
+
+**Quick configuration:**
+- Copy `.env.example` to `.env`
+- Edit `.env` to change port, host, and other settings
+- Restart dev server after changes
+
+**Common configurations:**
+```env
+# Change development port
+VITE_PORT=3000
+
+# Expose server on network
+VITE_HOST=0.0.0.0
+
+# Customize app metadata
+VITE_APP_TITLE="My Markdown Editor"
+```
+
+For complete environment variable documentation, see [ENV_CONFIG.md](ENV_CONFIG.md)
 
 ## 🛠️ Usage
 
